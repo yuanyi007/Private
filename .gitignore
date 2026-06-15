@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+backend/dist/
+backend/build/
+*.spec
+*.egg
+
+# Node / Electron
+node_modules/
+gui/dist/
+gui/dist-electron/
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Temp / Backup
+*~
+*.swp
+*.tmp
+~$*
+
+# Sensitive (uncomment if needed)
+# backend/weapons.json
